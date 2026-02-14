@@ -17,8 +17,8 @@ struct CategoryView: View {
             Image(systemName: icon)
                 .resizable()
                 .scaledToFit()
-                .frame(width: 30)
-                .background(Color("Primary"))
+                .frame(width: 50, height: 50)
+                .background(Color(.red))
                 .clipShape(.circle)
                 .foregroundStyle(Color("Secondary"))
             

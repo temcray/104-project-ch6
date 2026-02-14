@@ -19,12 +19,12 @@ struct SpecialistCardView: View {
                 .scaledToFit()
                 .frame(width: 40, height: 40)
                 .clipShape(Circle())
-                .foregroundStyle(Color("Primary"))
+                .foregroundStyle(Color(.red))
             
             VStack(alignment: .leading, spacing: 4) {
                 Text(specalist.name)
                     .font(.headline)
-                    .foregroundStyle(Color("Primary"))
+                    .foregroundStyle(Color(.red))
                 
                 Text(specalist.specialty)
                     .font(.subheadline)
@@ -50,7 +50,7 @@ struct SpecialistCardView: View {
                     Text("Book")
                         .padding(.vertical, 6)
                         .padding(.horizontal, 12)
-                        .background(Color("Primary"))
+                        .background(Color(.red))
                         .foregroundStyle(.white)
                 }
             }

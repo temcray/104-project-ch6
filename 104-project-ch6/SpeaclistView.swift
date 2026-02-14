@@ -19,7 +19,7 @@ struct SpeaclistView: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                Color("Primary")
+                Color(.red)
                     .ignoresSafeArea()
                 
                 VStack(spacing: 40){
@@ -53,7 +53,7 @@ struct SpeaclistView: View {
                             NavigationLink(destination: AllCateogriseView()) {
                                 Text("See All")
                                     .font(.headline)
-                                    .foregroundStyle(Color("Primary"))
+                                    .foregroundStyle(Color(.red))
                             }
                             
                         }// END HSTACK
