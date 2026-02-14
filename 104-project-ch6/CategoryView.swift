@@ -8,11 +8,28 @@
 import SwiftUI
 
 struct CategoryView: View {
+    let icon: String
+    let title: String
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        
+        VStack {
+            
+            Image(systemName: icon)
+                .resizable()
+                .scaledToFit()
+                .frame(width: 30)
+                .background(Color("Primary"))
+                .clipShape(.circle)
+                .foregroundStyle(Color("Secondary"))
+            
+            Text("Text")
+                .font(.headline)
+             
+        }
+        .frame(width: 100)
     }
 }
 
 #Preview {
-    CategoryView()
+    CategoryView(icon: "eye", title: "Lashes")
 }

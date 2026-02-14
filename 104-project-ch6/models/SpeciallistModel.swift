@@ -5,14 +5,22 @@
 //  Created by Tatiana6mo on 2/12/26.
 //
 
-import SwiftUI
+import Foundation
 
-struct SpeciallistModel: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+class Specialist: Identifiable {
+    var id: UUID = UUID()
+    var name: String
+    var specialty: String
+    var salaryRange: String
+    var rating: Double
+    var image: String
+
+    init(name: String, specialty: String, salaryRange: String, rating: Double, image: String) {
+        self.id = UUID()
+        self.name = name
+        self.specialty = specialty
+        self.salaryRange = salaryRange
+        self.rating = rating
+        self.image = image
     }
-}
-
-#Preview {
-    SpeciallistModel()
 }

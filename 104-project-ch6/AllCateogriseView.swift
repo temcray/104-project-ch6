@@ -9,7 +9,20 @@ import SwiftUI
 
 struct AllCateogriseView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack(spacing: 20) {
+            Image(systemName: "progress.indicator")
+                .font(.largeTitle).bold()
+            
+            Text("All Caregories")
+                .font(.largeTitle).bold()
+            
+            Text("Under construction...")
+                .foregroundStyle(Color.gray)
+            
+        }
+        .navigationTitle("All Categories")
+        .navigationBarTitleDisplayMode(.inline)
+        .padding()
     }
 }
 
